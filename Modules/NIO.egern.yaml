@@ -1,21 +1,21 @@
-name: 蔚来签到与惊喜商城
-description: 蔚来 App 每日签到 + 惊喜商城浏览任务 (Egern 专用模块)
-author: pwremilk
-homepage: https://github.com/pwremilk/Loon-Script
-icon: https://raw.githubusercontent.com/pwremilk/Loon-Script/main/icon/nio.png
+name: "蔚来签到与惊喜商城"
+description: "蔚来 App 每日签到 + 惊喜商城浏览任务 (Egern 专用模块)"
+author: "pwremilk"
+homepage: "https://github.com/pwremilk/Loon-Script"
+icon: "https://raw.githubusercontent.com/pwremilk/Loon-Script/main/icon/nio.png"
 
 mitm:
   hostnames:
-    - app.nio.com
-    - gateway-front-external.nio.com
+    - "app.nio.com"
+    - "gateway-front-external.nio.com"
 
 scriptings:
-  - name: 蔚来签到-抓凭据
-    match: ^https:\/\/gateway-front-external\.nio\.com\/moat\/2001244\/n\/c\/csd-config\/config|^https:\/\/app\.nio\.com\/n\/c\/award\/v2\/checkin
-    script_url: https://raw.githubusercontent.com/pwremilk/Loon-Script/main/Scripts/NIO.egern.js
+  - name: "蔚来签到-抓凭据"
+    match: "^https:\\/\\/gateway-front-external\\.nio\\.com\\/moat\\/2001244\\/n\\/c\\/csd-config\\/config|^https:\\/\\/app\\.nio\\.com\\/n\\/c\\/award\\/v2\\/checkin"
+    script_url: "https://raw.githubusercontent.com/pwremilk/Loon-Script/main/Scripts/NIO.egern.js"
     timeout: 10
-  - name: 蔚来签到与惊喜商城
-    cron: 40 8 * * *
-    script_url: https://raw.githubusercontent.com/pwremilk/Loon-Script/main/Scripts/NIO.egern.js
+  - name: "蔚来签到与惊喜商城"
+    cron: "40 8 * * *"
+    script_url: "https://raw.githubusercontent.com/pwremilk/Loon-Script/main/Scripts/NIO.egern.js"
     timeout: 120
     update_interval: 86400
