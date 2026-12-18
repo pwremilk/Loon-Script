@@ -18,3 +18,8 @@ scriptings:
 mitm:
   hostnames:
     - "u6.y.qq.com"
+rules:
+  - domain:
+      match: "tmead.y.qq.com"
+      policy: DIRECT
+      name: "QQ音乐 tmead 直连"
